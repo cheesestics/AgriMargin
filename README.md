@@ -32,7 +32,6 @@ The exact definitions and calculation methods should be read alongside the proje
 - Tableau Public — data visualization and dashboard
 
 ## Repository Structure
-- `Documentation/` — project report, data dictionary, cleaning, and validation documentation
 - `Dataset/` — raw and cleaned datasets
 - `Analysis/` — scripts and supporting analytical work
 - `Dashboard/` — dashboard access information and related materials
